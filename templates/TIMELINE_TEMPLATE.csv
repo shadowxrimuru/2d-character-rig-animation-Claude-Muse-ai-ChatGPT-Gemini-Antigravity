@@ -1,0 +1,5 @@
+frame,pose,face,seed,note
+0,senyum,senyum,,First frame is always 0
+24,menunjuk,senyum,,One pose per row one face per row
+30,menunjuk,blink,7,Seeded blink — random without a seed is rejected
+95,khusyuk,khusyuk,,Last frame is duration minus 1
